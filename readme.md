@@ -8,7 +8,8 @@
 Merging to `master` runs the CircleCI `build_and_deploy` job:
 [semantic-release](https://semantic-release.gitbook.io/) computes the version
 from the squash-commit title (conventional commits: `fix:` → patch, `feat:` →
-minor, `feat!:`/`BREAKING CHANGE` → major; `chore:`/`docs:`/plain titles →
+minor, a `BREAKING CHANGE:` footer in the squash body → major (a `feat!:` title
+alone releases nothing: the `!` is not parsed); `chore:`/`docs:`/plain titles →
 **no release**), pushes the version-bump commit + tag, creates the GitHub
 release, and the job then publishes to npm via
 [trusted publishing](https://docs.npmjs.com/trusted-publishers) (CircleCI
