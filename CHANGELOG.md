@@ -1,3 +1,10 @@
+## [4.2.2](https://github.com/tibber/tibber-express-utils/compare/v4.2.1...v4.2.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#99](https://github.com/tibber/tibber-express-utils/issues/99)) ([ad2e01b](https://github.com/tibber/tibber-express-utils/commit/ad2e01b127d5ab17af7248e6ef3d1a6d06e503c0))
+
 ## [4.2.1](https://github.com/tibber/tibber-express-utils/compare/v4.2.0...v4.2.1) (2026-11-09)
 
 
